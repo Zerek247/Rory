@@ -58,7 +58,9 @@
   font-family: 'Great Vibes', cursive;
   font-weight: 400;
   font-size: clamp(5rem, 18vw, 8.5rem);
-  line-height: 1;
+  line-height: 1.3;
+  padding: 0.15em 0.1em 0.05em;
+  overflow: visible;
   background: linear-gradient(135deg, #ff8fb1 0%, #d11a2e 45%, #ffc4d6 80%, #6a8fc4 100%);
   -webkit-background-clip: text;
   background-clip: text;

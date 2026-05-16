@@ -37,13 +37,15 @@
   font-family: 'Great Vibes', cursive;
   font-weight: 400;
   font-size: clamp(5rem, 18vw, 8rem);
-  line-height: 1;
+  line-height: 1.4;
+  padding: 0.2em 0.15em 0.1em;
+  overflow: visible;
   background: linear-gradient(135deg, #ff8fb1 0%, #d11a2e 45%, #ffc4d6 80%, #6a8fc4 100%);
   -webkit-background-clip: text;
   background-clip: text;
   -webkit-text-fill-color: transparent;
   filter: drop-shadow(0 0 30px rgba(209, 26, 46, 0.45));
-  margin: 6px 0 22px;
+  margin: 0 0 12px;
   animation: shimmer 6s ease-in-out infinite;
   text-align: center;
 }
